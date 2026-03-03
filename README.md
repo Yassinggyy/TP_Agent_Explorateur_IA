@@ -2,7 +2,7 @@
 
 Ce dépôt contient l'implémentation Python d'un agent explorateur intelligent évoluant dans un environnement 2D continu et discret. 
 
-**Auteurs :** Yassine Ouarhezi & Yassine Zahouani  
+**Auteurs :** Yassine Ouarhezi
 **Niveau :** 4ème année - Intelligence Artificielle et Data Science  
 
 ## 🎯 Objectifs du Projet
